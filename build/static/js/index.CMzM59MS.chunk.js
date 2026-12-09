@@ -1,0 +1,1 @@
+const _=3,c=(t,o,s)=>({midplane:t.midplane_z[o],top:t.mean_positive[o],bottom:-t.mean_negative[o],range:3*s}),g=(t,{midplane:o,top:s,bottom:a,range:r})=>{const e=t-o,i=e>0?e-s:-e-a,n=Math.floor(255*(1-Math.min(1,Math.abs(i)/r)));return i>=0?(n<<16)+(n<<8)+255:16711680+(n<<8)+n};export{_ as F,c as a,g};

@@ -19,10 +19,10 @@ workbox.precaching.cleanupOutdatedCaches();
 workbox.precaching.precacheAndRoute([
   {
     "url": "index.html",
-    "revision": "b208069adcb328092fd77cc71878ef83"
+    "revision": "faffd4610e36516c22754e3a482a93ed"
   },
   {
-    "url": "static/js/main.Dvg-4Rkk.js"
+    "url": "static/js/main.YAI4AFb4.js"
   }
 ], {}); // content will be injected here
 
